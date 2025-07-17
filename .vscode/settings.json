@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\nathaniel\\OneDrive\\Documentos\\JAVA\\edu.Duke\\courserajava.jar",
+        "c:\\Users\\nathaniel\\OneDrive\\Documentos\\JAVA\\edu.Duke\\apache-csv.jar"
+    ]
+}
